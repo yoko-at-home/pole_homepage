@@ -49,15 +49,19 @@ export const CurrentSongs: FC<CardProps> = (props) => {
   return (
     <div id="songs">
       <PageTitle>ポレポーレが練習している作品</PageTitle>
-      <div className="mt-10 grid grid-cols-1 gap-3 md:grid-cols-2 md:px-3 lg:grid-cols-3">
-        {data.map((d) => {
-          return (
-            <button type="button" key={d.header} onClick={handleButtonClick(d)}>
-              <Card imageFileName={d.imageFileName} header={d.header} content={d.content} subheader={d.subheader} />
-            </button>
-          );
-        })}
-      </div>
+      {data.length === 0 ? (
+        <p className="mt-10 text-center text-lg leading-loose">現在準備中</p>
+      ) : (
+        <div className="mt-10 grid grid-cols-1 gap-3 md:grid-cols-2 md:px-3 lg:grid-cols-3">
+          {data.map((d) => {
+            return (
+              <button type="button" key={d.header} onClick={handleButtonClick(d)}>
+                <Card imageFileName={d.imageFileName} header={d.header} content={d.content} subheader={d.subheader} />
+              </button>
+            );
+          })}
+        </div>
+      )}
       <Modal>
         <div className="rounded bg-white py-10 px-2 text-gray-500 sm:px-4 md:px-10">
           <CardModal
