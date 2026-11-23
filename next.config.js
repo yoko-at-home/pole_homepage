@@ -3,7 +3,12 @@
  */
 const nextConfig = {
   images: {
-    domains: ["images.microcms-assets.io"],
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "images.microcms-assets.io",
+      },
+    ],
   },
   async redirects() {
     return [
