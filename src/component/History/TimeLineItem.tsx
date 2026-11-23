@@ -47,6 +47,11 @@ export const TimeLineItem: FC<Props> = (props) => {
               {/* event.eventが空でない場合に表示 */}
               <h3 className="vertical-timeline-element-title">{event.title || "デフォルトのイベント名"}</h3>
               <p className="vertical-timeline-element--work">{event.event || "デフォルトのイベント名"}</p>
+              {event.href ? (
+                <Link href={event.href} className="mt-2 inline-block text-sm font-bold text-[#3d6b4f] underline">
+                  ニュースを見る
+                </Link>
+              ) : null}
               <div>{parsedContent}</div> {/* sanitizedContentが表示される部分 */}
             </VerticalTimelineElement>
           );

@@ -1,13 +1,22 @@
-export const data = [
+export type HistoryItem = {
+  date: string;
+  event: string;
+  href?: string;
+  title: string;
+};
+
+export const data: HistoryItem[] = [
   {
     date: "2026年11月6日（金）",
     title: "第4回コンサート",
-    event: "第4回コンサートを目指して活動中",
+    event: "第4回コンサートを海老名市文化会館にて開催しました。",
+    href: "/news/2026-concert",
   },
   {
     date: "2025年5月24日（土）",
     title: "第3回コンサート",
     event: "第3回コンサートを大和市文化創造拠点シリウスサブホールにて開催しました。",
+    href: "/news/3rd_concert",
   },
   {
     date: "2023年〜2026年",
@@ -19,26 +28,31 @@ export const data = [
     title: "第2回コンサート",
     event:
       "ハーモニーホール座間にて。演奏曲：組曲 三つの不思議な仕事、愛する歌（ひばり・ロマンチストの豚・海と涙と私と・ユレル・さびしいカシの木・きんいろの太陽がもえる朝に）、青春歌謡2008（或る日突然・恋の季節・VACATION・ブルーライト ヨコハマ・夜明けのスキャット・また逢う日まで）",
+    href: "/news/2nd-concert-report",
   },
   {
     date: "2023年6月4日",
     title: "湘南合唱祭",
     event: "伊勢原文化会館にて。演奏曲：ひばり、ロマンチストの豚（組曲 愛する歌 より）",
+    href: "/news/4lrh51y15ad0",
   },
   {
     date: "2022年12月",
     title: "今年もクリスマス会",
     event: "立野台コミュニティセンターにて、盛大に座間市立野台コミセン祭りを祝う。会食も復活",
+    href: "/news/2022-christmas-party",
   },
   {
     date: "2022年11月",
     title: "座間市立野台コミセン祭り",
     event: "演奏曲：365日の紙飛行機、ある日突然、恋の季節、VACATION 他</small>",
+    href: "/news/3ccjihii-t2",
   },
   {
     date: "2022年10月",
     title: "座間市民音楽祭",
     event: "演奏曲：365日の紙飛行機、しあわせよカタツムリに乗って",
+    href: "/news/zama-music-festival-28th-2022",
   },
   {
     date: "2022年6月",
